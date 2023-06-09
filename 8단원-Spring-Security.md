@@ -91,7 +91,7 @@ public interface UserRepository extends JpaRepository<User,Long> {
 >
 > `findByActiveTrue` 또는 `findByActiveFalse`: `active`라는 boolean 속성이 true 또는 false인 엔티티를 조회합니다.
 
-
+---
 
 > public interface UserRepository extends JpaRepository<User,Long> { 
 >
